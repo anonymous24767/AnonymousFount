@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Afterimage is a collection of 15 original typefaces and matching color themes by AnonymousFount.">
+  <title>Afterimage — AnonymousFount</title>
+  <link rel="stylesheet" href="specimen/collection.css">
+  <link rel="stylesheet" href="specimen/studio.css">
+  <script defer src="specimen/collection.js"></script>
+  <script defer src="specimen/studio.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="AnonymousFount home"><span class="brand-mark" aria-hidden="true">✳</span> AnonymousFount</a>
+      <nav aria-label="Main navigation">
+        <a href="#type-tester">Type tester</a>
+        <a href="#collection">Collection</a>
+      </nav>
+      <a class="source-link" href="https://github.com/anonymous24767/AnonymousFount">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="signal" aria-hidden="true"></span> AnonymousFount / Release 01</p>
+        <h1 id="title">Afterimage<span>.</span></h1>
+        <p class="lede">Fifteen original typefaces. Fifteen color worlds.<br class="wide-break"> Try them together or make your own pairing.</p>
+      </div>
+      <div class="intro-glyph" data-face="vesperrift" aria-hidden="true"><span>Aa</span></div>
+    </section>
+
+    <section id="type-tester" aria-labelledby="tester-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE STUDIO</p><h2 id="tester-heading">Type tester</h2></div>
+        <p class="section-note">Set your own text and pair any face with any palette.</p>
+      </div>
+      <div class="studio">
+        <div class="controls">
+          <label>Typeface<select id="face-select"></select></label>
+          <label>Color theme<select id="theme-select"></select></label>
+          <label class="size-control"><span>Size <output id="size-display" for="size-control">96 px</output></span>
+            <input id="size-control" type="range" min="22" max="150" value="96">
+          </label>
+        </div>
+        <div class="sample" data-palette="vesperrift">
+          <div class="sample-top"><span id="active-category"></span><span id="theme-name"></span></div>
+          <label class="sr-only" for="sample-text">Preview text</label>
+          <textarea id="sample-text" data-face="vesperrift" rows="3" spellcheck="false">The night has teeth.</textarea>
+          <div class="sample-bottom">
+            <div class="swatches" aria-label="Theme color palette"></div>
+            <button class="reset" id="reset-text" type="button">Reset text</button>
+          </div>
+        </div>
+        <div class="studio-footer">
+          <p id="face-description"></p>
+          <div class="downloads" aria-label="Download selected typeface">
+            <a id="web-download" class="file-button" download>WOFF2 <span aria-hidden="true">↓</span></a>
+            <a id="desktop-download" class="file-button primary" download>Download TTF <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+      <noscript><p>Enable JavaScript to use the tester. The font files are available in the repository’s <a href="fonts/">fonts</a> folder.</p></noscript>
+    </section>
+
+    <section id="collection" class="collection-section" aria-labelledby="collection-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">RELEASE 01</p><h2 id="collection-heading">The collection</h2></div>
+        <p class="section-note">Choose a specimen to load its typeface and matching theme.</p>
+      </div>
+      <div id="specimen-grid" class="specimen-grid"></div>
+    </section>
+  </main>
+  <footer class="site-footer shell">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">✳</span> AnonymousFount</a>
+    <span>Afterimage / Release 01</span>
+  </footer>
+</body>
+</html>
